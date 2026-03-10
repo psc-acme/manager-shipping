@@ -1,0 +1,41 @@
+{
+    "name": "psc-acme/manager-shipping",
+    "description": "Package manager-shipping for psc-acme organization",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\ManagerShipping\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.1",
+        "symfony/console": "^7.0",
+        "firebase/php-jwt": "^6.0",
+        "nikic/php-parser": "^5.0",
+        "symfony/serializer": "^7.0",
+        "spatie/laravel-permission": "^6.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5",
+        "friendsofphp/php-cs-fixer": "^3.0",
+        "phpunit/phpunit": "^11.0"
+    },
+    "minimum-stability": "dev",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
